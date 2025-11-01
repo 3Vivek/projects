@@ -1,0 +1,27 @@
+body{
+    background-color:black;
+    padding-left: 10%;
+}
+.box{
+     font-size: larger;
+     margin: 12%;
+     width: 50%;
+     height: 60%;
+     margin-top: 15%;
+     max-width: 700px;
+     text-align: center;
+     background-color:white;
+}
+p{
+    color: black;
+}
+h1{
+    color :blue;
+    font-style: italic;
+}
+.box Button{
+      width: 15rem;
+      height: 2rem;
+      background-color: rgb(245, 128, 86);
+      font-size: medium;
+}
